@@ -15,6 +15,6 @@ $escape = function ($value) { return htmlspecialchars((string) $value, ENT_QUOTE
     <figure class="litd-frame litd-frame-wide">
         <img src="<?= $escape($R) ?>branding/about-class.jpg" alt="Learners gathered for a Saturdays in the D class">
     </figure>
-    <p><a class="litd-text-link" href="<?= $escape($R) ?>certificate">Certificate courses</a> · <a class="litd-text-link" href="<?= $escape($R) ?>youth">Youth programs</a> · <a class="litd-text-link" href="<?= $escape($R) ?>sponsors">Sponsors and partners</a></p>
+    <p><a class="litd-text-link" href="<?= $escape($CFG->litd_public['courses']) ?>">Certificate courses</a> · <a class="litd-text-link" href="<?= $escape($CFG->litd_public['youth']) ?>">Youth programs</a> · <a class="litd-text-link" href="<?= $escape($CFG->litd_public['sponsors']) ?>">Sponsors and partners</a></p>
 </article>
 <?php require __DIR__ . '/foot.php';

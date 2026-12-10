@@ -47,7 +47,7 @@ foreach ($photos as $photo) { ?>
                 <h2 id="about-title">About Us</h2>
                 <p>Saturdays in the D is a <strong>free</strong> community-focused program developed by the <a href="https://detroitmi.gov/" target="_blank" rel="noreferrer noopener">City of Detroit</a> in partnership with the <a href="https://detroit.umich.edu/umci/" target="_blank" rel="noreferrer noopener">University of Michigan Center for Innovation</a> located in Detroit and supported by Ally Financial. It offers a range of educational and professional development opportunities for Detroit residents, including enrichment activities for youth, workforce-focused workshops, and certification programs for adults, emphasizing skill building, career advancement, and college readiness.</p>
                 <p>With additional wraparound services like technology loans, peer mentorship, and career counseling, the program empowers participants to explore new opportunities, develop competencies, and connect to thriving career pathways.</p>
-                <p><a class="litd-text-link" href="<?= $escape($R) ?>about">Read more about the program</a></p>
+                <p><a class="litd-text-link" href="<?= $escape($CFG->litd_public['about']) ?>">Read more about the program</a></p>
             </div>
             <figure class="litd-frame">
                 <img src="<?= $brand ?>about-class.jpg" alt="Saturdays in the D learners in class" loading="lazy">
@@ -111,7 +111,7 @@ foreach ($photos as $photo) { ?>
                 <li><img src="<?= $brand ?>partner-mionline.png" alt="Michigan Online"></li>
                 <li><img src="<?= $brand ?>partner-stacked.png" alt="University of Michigan Center for Innovation in Detroit"></li>
             </ul>
-            <p class="litd-partners-more">Learn more about our partners and how to become one <a href="<?= $escape($R) ?>sponsors">here</a>.</p>
+            <p class="litd-partners-more">Learn more about our partners and how to become one <a href="<?= $escape($CFG->litd_public['sponsors']) ?>">here</a>.</p>
         </div>
     </section>
 

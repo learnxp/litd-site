@@ -5,6 +5,7 @@ function litdBuildMenu() {
 
     $home = rtrim($CFG->apphome, '/');
     $tsugi = rtrim($CFG->wwwroot, '/');
+    $public = $CFG->litd_public;
     $escape = function ($value) {
         return htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
     };
@@ -20,10 +21,11 @@ function litdBuildMenu() {
             . '</span>',
         $home
     );
-    $set->addLeft('About', $home . '/about');
+    // Tsugi opens off-site menu links in a new tab unless a target is already set.
+    $same = 'target="_self"';
     $set->addLeft('Course Catalog', $tsugi . '/catalog');
-    $set->addLeft('Youth Programs', $home . '/youth');
-    $set->addLeft('Workshops & Events', $home . '/workshops');
+    $set->addLeft('Youth Programs', $public['youth'], false, $same);
+    $set->addLeft('Workshops & Events', $public['workshops'], false, $same);
 
     if ( \Tsugi\Core\ReqScope::isLoggedInLegacy() ) {
         $set->addLeft('Instructor', $tsugi.'/instructor');

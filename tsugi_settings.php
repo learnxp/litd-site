@@ -32,6 +32,15 @@ $CFG->show_course_catalog = true;
 $CFG->allow_course_create = true;
 $CFG->privacy_url = $CFG->apphome . '/privacy';
 
+// Marketing pages live on the public site. Privacy and the Tsugi catalog stay here.
+$CFG->litd_public = array(
+    'about' => 'https://www.learninginthed.com/about/',
+    'courses' => 'https://www.learninginthed.com/register/courses/',
+    'youth' => 'https://www.learninginthed.com/register/youth-programs/',
+    'workshops' => 'https://www.learninginthed.com/register/workshops/',
+    'sponsors' => 'https://www.learninginthed.com/sponsors-and-partners/',
+);
+
 $CFG->tool_folders = array('admin', '../tools', '../mod');
 $CFG->install_folder = $CFG->dirroot . '/../mod';
 $CFG->badge_path = $CFG->dirroot . '/../badges';
